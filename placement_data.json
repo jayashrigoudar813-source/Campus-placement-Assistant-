@@ -1,0 +1,25 @@
+{
+  "rules": [
+    "Students must register on the placement portal 48 hours before a drive.",
+    "Once an offer above 8 LPA is accepted, students cannot sit for lower-tier mass drives.",
+    "Attendance in pre-placement talks is mandatory unless excused by the TPO."
+  ],
+  "drives": [
+    {
+      "company": "NovaCloud Systems",
+      "role": "Software Engineer Intern",
+      "date": "2027-01-18",
+      "min_cgpa": 7.5,
+      "max_backlogs": 0,
+      "branches": ["CSE", "IT", "ECE"]
+    },
+    {
+      "company": "FinPulse Analytics",
+      "role": "Data Analyst",
+      "date": "2027-01-25",
+      "min_cgpa": 7.0,
+      "max_backlogs": 1,
+      "branches": ["CSE", "IT", "ECE", "EEE", "MECH"]
+    }
+  ]
+}
